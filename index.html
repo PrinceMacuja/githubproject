@@ -19,22 +19,36 @@
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            height: 100%;
+            min-height: 100vh;
             max-width: 800px; /* or any value you deem fit */
-            margin: 0 auto;
+            margin-inline: auto;
+            padding-block: 20px;
         }
 
         header {
-            background-color: #f4f4f4;
+            background-color: #82CAFF;
             padding: 10px 0;
             width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
             text-align: center;
+        }
+
+        header h1 {
+            margin: 0 0 10px 0;
         }
 
         nav a {
             margin: 0 15px;
             text-decoration: none;
             color: #333;
+        }
+
+        nav a:hover {
+            color: #151B54;
+            text-decoration: underline;
         }
 
         section {
@@ -47,7 +61,35 @@
             height: auto;
             margin: 20px auto;
             display: block;
+            border-radius: 50px;
         }
+
+        #projects ul {
+            list-style: none;
+            text-align: left;
+            padding: 0;
+        }
+
+        #projects a {
+            text-decoration: none;
+            color: #0041C2;
+        }
+
+        #projects a:hover {
+            color: #151B54;
+            text-decoration: underline;
+        }
+
+        #contact a {
+            text-decoration: none;
+            color: #0041C2;
+        }
+
+        #contact a:hover {
+            color: #151B54;
+            text-decoration: underline;
+        }
+        
     </style>
 </head>
 
@@ -82,7 +124,7 @@
         <section id="contact">
             <h2>Contact</h2>
             <p>
-                You can send me an email through <a href="emailto:princemacuja@gmail.com">princemacuja@gmail.com</a>
+                You can send me an email through <a href="mailto:princemacuja@gmail.com">princemacuja@gmail.com</a>
             </p>
         </section>
 
